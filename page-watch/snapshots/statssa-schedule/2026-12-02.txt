@@ -1,0 +1,10 @@
+P0160 - Residential Property Price Index Report , July 2026 | 03 December 2026 (Thursday) | 09:00
+P4141 - Electricity generated and available for distribution, October 2026 | 03 December 2026 (Thursday) | 13:00
+P0043.1 - Statistics of Liquidations, November 2026 | 08 December 2026 (Tuesday) | 13:00
+P0043.2 - Statistics of insolvencies, November 2026 | 08 December 2026 (Tuesday) | 14:30
+P6242.1 - Retail trade sales, October 2026 | 09 December 2026 (Wednesday) | 13:00
+P0041 - Statistics of civil cases for debt, October 2026 | 09 December 2026 (Wednesday) | 14:30
+P0142.7 - Export and import unit value indices, October 2026 | 10 December 2026 (Thursday) | 10:00
+P6141.2 - Wholesale trade sales, October 2026 | 10 December 2026 (Thursday) | 11:00
+P2041 - Mining: Production and sales, October 2026 | 10 December 2026 (Thursday) | 11:30
+P3041.2 - Manufacturing: Production and sales, October 2026 | 10 December 2026 (Thursday) | 13:00
